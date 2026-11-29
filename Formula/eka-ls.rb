@@ -7,28 +7,28 @@
 class EkaLs < Formula
   desc "Modern replacement for ls with GNU-compatible output"
   homepage "https://github.com/alexlm78/eka"
-  version "0.5.17"
+  version "0.5.19"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/alexlm78/eka/releases/download/v0.5.17/eka-0.5.17-aarch64-apple-darwin.tar.gz"
-      sha256 "088224ba8ddeb2e49bcfe75586ecfcb033909ec3347c2684699494783654a134"
+      url "https://github.com/alexlm78/eka/releases/download/v0.5.19/eka-0.5.19-aarch64-apple-darwin.tar.gz"
+      sha256 "89ebf26b2d5bf047c227e99009ea3cad93030b94f09ed5de138a0bf98a810855"
     end
     on_intel do
-      url "https://github.com/alexlm78/eka/releases/download/v0.5.17/eka-0.5.17-x86_64-apple-darwin.tar.gz"
-      sha256 "d0b2052207ef764cdef8237f91c56f807cc1aff2751bfaaaf24ce669a3771cec"
+      url "https://github.com/alexlm78/eka/releases/download/v0.5.19/eka-0.5.19-x86_64-apple-darwin.tar.gz"
+      sha256 "9ef27575b9a8774dfcf3976b0c9fe25ca1f7030232a6416a89ad9bbb095f4a21"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alexlm78/eka/releases/download/v0.5.17/eka-0.5.17-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b6ac51421727810eb3423026d62c637feb203197be670af9568674a90523ce98"
+      url "https://github.com/alexlm78/eka/releases/download/v0.5.19/eka-0.5.19-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "835de92e946e5c782dd14a9e58df2f74d677f16bbb54abb27445bd06db251ae2"
     end
     on_intel do
-      url "https://github.com/alexlm78/eka/releases/download/v0.5.17/eka-0.5.17-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a9089945c94234df67f10ceec509464aa965f4d5d76ecbd10bc468a07fa7297f"
+      url "https://github.com/alexlm78/eka/releases/download/v0.5.19/eka-0.5.19-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "129e5da4e966a4d83ec3c017fb369b72870b2c4905bf1543147eb02f75f52070"
     end
   end
 
